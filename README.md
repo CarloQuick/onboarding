@@ -230,7 +230,7 @@ After completion, your projects will be located at:
 
 ```
 C:\dev\
-├── Docker-order-shunostyle\    (Backend repo)
+├── Docker-repo\    (Backend repo)
 │   ├── docker-compose.yml
 │   ├── infra\
 │   └── src\                     (Frontend repo, nested)
@@ -244,7 +244,7 @@ C:\dev\
 
 ```powershell
 # Navigate to project
-cd C:\dev\Docker-order-shunostyle
+cd C:\dev\Docker-repo
 
 # Start Docker containers
 docker compose up -d
@@ -338,7 +338,7 @@ gh --version
 git config --global init.defaultBranch main
 
 # Set up SSH keys for GitHub (if preferred over HTTPS)
-ssh-keygen -t ed25519 -C "your.email@watahan.com"
+ssh-keygen -t ed25519 -C "your.email@something.com"
 ```
 
 ## Support
@@ -435,6 +435,6 @@ Ensure your `projects` array accurately reflects your organization's repository 
 **Project Repository:** [GitHub - Carlo Quick](https://github.com/CarloQuick)  
 **Maintained by:** Carlo Quick  
 **Last Updated:** October 2025  
-**License:** MIT (or specify your license)
+**License:** MIT
 
 **Contributions & Issues:** Feel free to open issues or submit pull requests for improvements!
